@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T10:13:30.376Z",
+  "fetchedAt": "2026-12-05T19:05:33.133Z",
   "source": "Ethereum mainnet (on-chain) + CoinGecko (price)",
   "assets": [
     {
@@ -20,7 +20,7 @@
       "symbol": "USDY",
       "decimals": 18,
       "totalSupply": "1099158592.021774390865871993",
-      "priceUsd": 1.15
+      "priceUsd": 1.16
     }
   ]
 }
