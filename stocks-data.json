@@ -1,39 +1,39 @@
 {
-  "fetchedAt": "2026-12-07T03:56:20.156Z",
+  "fetchedAt": "2026-12-07T14:38:11.304Z",
   "source": "Finnhub (free tier)",
   "assets": [
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
-      "price": 345.87,
-      "change": -0.98,
-      "changePct": -0.2825,
-      "high": 350.9199,
-      "low": 344.27,
-      "open": 349.76,
-      "previousClose": 346.85
+      "price": 350.77,
+      "change": 4.9,
+      "changePct": 1.4167,
+      "high": 351.63,
+      "low": 347.075,
+      "open": 347.075,
+      "previousClose": 345.87
     },
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 410.65,
-      "change": -14.11,
-      "changePct": -3.3219,
-      "high": 424.57,
-      "low": 408.35,
-      "open": 420.305,
-      "previousClose": 424.76
+      "price": 361.31,
+      "change": -49.34,
+      "changePct": -12.0151,
+      "high": 390.1525,
+      "low": 358.995,
+      "open": 390.1525,
+      "previousClose": 410.65
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 138.81,
-      "change": -11.76,
-      "changePct": -7.8103,
-      "high": 141.18,
-      "low": 136.51,
-      "open": 140.05,
-      "previousClose": 150.57
+      "price": 127.28,
+      "change": -11.53,
+      "changePct": -8.3063,
+      "high": 133.375,
+      "low": 127.19,
+      "open": 133.375,
+      "previousClose": 138.81
     }
   ]
 }
