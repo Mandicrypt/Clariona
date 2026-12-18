@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T07:45:27.582Z",
+  "fetchedAt": "2026-12-18T14:40:52.120Z",
   "source": "Ethereum mainnet (on-chain) + CoinGecko (price)",
   "assets": [
     {
@@ -9,7 +9,7 @@
       "name": "Ondo Short-Term U.S. Government Bond Fund",
       "symbol": "OUSG",
       "decimals": 18,
-      "totalSupply": "1089987.799192844641625801",
+      "totalSupply": "1089154.833580154758365909",
       "priceUsd": 117.66
     },
     {
@@ -19,7 +19,7 @@
       "name": "Ondo U.S. Dollar Yield",
       "symbol": "USDY",
       "decimals": 18,
-      "totalSupply": "1099006976.941547497667898792",
+      "totalSupply": "1099007007.188065969099530853",
       "priceUsd": 1.16
     }
   ]
