@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T07:43:57.425Z",
+  "fetchedAt": "2026-12-28T18:34:13.732Z",
   "source": "Ethereum mainnet (on-chain) + CoinGecko (price)",
   "assets": [
     {
@@ -19,7 +19,7 @@
       "name": "Ondo U.S. Dollar Yield",
       "symbol": "USDY",
       "decimals": 18,
-      "totalSupply": "1091405571.189187278919280812",
+      "totalSupply": "1091392213.266928883223566135",
       "priceUsd": 1.16
     }
   ]
